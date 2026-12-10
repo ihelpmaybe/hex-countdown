@@ -1,0 +1,6 @@
+{
+  "grade": "platinum",
+  "note": "verify-check.ps1 -Id hex-countdown exit 0 on 2026-12-10; leftovers none",
+  "updated": "2026-12-10",
+  "check": "project-progress/platinum/checks/hex-countdown.json"
+}

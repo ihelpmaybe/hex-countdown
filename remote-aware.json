@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "hex-countdown",
+  "name": "Hex Countdown",
+  "public": true,
+  "kind": "android-apk",
+  "repo": "https://github.com/ihelpmaybe/hex-countdown",
+  "paths": {
+    "product": "/"
+  },
+  "faces": [
+    {
+      "id": "github-readme",
+      "url": "https://github.com/ihelpmaybe/hex-countdown",
+      "role": "docs"
+    },
+    {
+      "id": "releases",
+      "url": "https://github.com/ihelpmaybe/hex-countdown/releases/latest",
+      "role": "downloads"
+    }
+  ],
+  "health_url": null,
+  "notes": "Sideloaded Android phone + Wear OS APKs. No always-on server. Custom RPC via in-app fields; shipped rpc.json stays empty."
+}

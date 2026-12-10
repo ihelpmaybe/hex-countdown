@@ -1,0 +1,56 @@
+name: HexCountdown
+options:
+  bundleIdPrefix: com.ihelpmaybe
+  deploymentTarget:
+    iOS: "17.0"
+    watchOS: "10.0"
+  createIntermediateGroups: true
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    DEVELOPMENT_TEAM: "" # set in Xcode
+targets:
+  HexCountdown:
+    type: application
+    platform: iOS
+    sources:
+      - path: HexCountdown
+        excludes:
+          - HexCountdownWidget.swift
+      - path: Shared
+    settings:
+      base:
+        TARGETED_DEVICE_FAMILY: "1,2"
+        PRODUCT_BUNDLE_IDENTIFIER: com.ihelpmaybe.hexcountdown
+        INFOPLIST_KEY_CFBundleDisplayName: Hex Countdown
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+    dependencies:
+      - target: HexCountdownWidget
+    entitlements:
+      path: HexCountdown/HexCountdown.entitlements
+      properties:
+        com.apple.security.application-groups:
+          - group.com.ihelpmaybe.pulsechainwidgets
+
+  HexCountdownWidget:
+    type: app-extension
+    platform: iOS
+    sources:
+      - path: HexCountdown
+        includes:
+          - StakeModels.swift
+          - HexRpc.swift
+          - StakeStore.swift
+          - HexCountdownWidget.swift
+      - path: Shared
+    settings:
+      base:
+        TARGETED_DEVICE_FAMILY: "1,2"
+        PRODUCT_BUNDLE_IDENTIFIER: com.ihelpmaybe.hexcountdown.widget
+        INFOPLIST_KEY_CFBundleDisplayName: Hex Countdown
+        INFOPLIST_FILE: HexCountdown/Widget-Info.plist
+    entitlements:
+      path: HexCountdown/HexCountdownWidget.entitlements
+      properties:
+        com.apple.security.application-groups:
+          - group.com.ihelpmaybe.pulsechainwidgets

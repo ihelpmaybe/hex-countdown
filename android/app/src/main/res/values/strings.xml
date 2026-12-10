@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Hex Countdown</string>
+    <string name="widget_name">Hex Countdown</string>
+    <string name="widget_description">A tiny days-left tile for your next HEX stake.</string>
+    <string name="tagline">HEX maturity · PulseChain + Ethereum</string>
+    <string name="setup_blurb">Paste a wallet, then pin the hex tile to your home screen. Sync to Wear for the same countdown on your watch.</string>
+    <string name="address_hint">0x…</string>
+    <string name="import_wallet">Save</string>
+    <string name="refresh">Refresh</string>
+    <string name="sync_watch">Sync to watch</string>
+    <string name="import_ics">Import HEX Watch .ics</string>
+    <string name="import_ics_short">.ics</string>
+    <string name="clear">Clear</string>
+    <string name="rpc_section">Custom RPC (optional · empty uses public failover)</string>
+    <string name="rpc_pulse_hint">PulseChain RPC URL</string>
+    <string name="rpc_eth_hint">Ethereum RPC URL</string>
+    <string name="save_rpc">Save RPC</string>
+</resources>

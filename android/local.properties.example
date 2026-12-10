@@ -1,0 +1,4 @@
+## Copy to local.properties (gitignored) and point at an Android SDK.
+## Example if you share a lean SDK with Pulse Glance:
+# sdk.dir=../pulse-hex-smartwatch/.android-sdk
+sdk.dir=

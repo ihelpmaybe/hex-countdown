@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="160dp"
+    android:height="160dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+    <!-- Soft Pulse/HEX hexagon tile -->
+    <path
+        android:fillColor="#140E18"
+        android:pathData="M50,4 L92,27 L92,73 L50,96 L8,73 L8,27 Z" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M50,8 L88,29 L88,71 L50,92 L12,71 L12,29 Z"
+        android:strokeWidth="1.6"
+        android:strokeColor="#FE01FA" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M50,14 L82,32 L82,68 L50,86 L18,68 L18,32 Z"
+        android:strokeWidth="1.2"
+        android:strokeColor="#FF851F" />
+</vector>
