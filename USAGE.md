@@ -17,13 +17,9 @@ The phone owns the data. Wear OS shows the same “next stake” countdown after
 
 ## Wear OS / Galaxy Watch
 
-1. Build/install the Wear APK (`-Target wear`, or `scripts/install-wear.ps1`).
+1. Install `hex-countdown-wear.apk` from Releases (or build with `-Target wear` / `scripts/install-wear.ps1`).
 2. Open **Hex Countdown** on the watch — it requests the phone snapshot (or use **Sync to watch** on the phone).
 3. You’ll see days **until end**, or **grace left**, matching the phone tile.
-
-## iPhone
-
-Build from [`apple/`](./apple/). Mac + Xcode required. (Watch face for Hex Countdown on Apple Watch is not shipped yet — phone widget only on Apple.)
 
 ## Privacy & safety
 
@@ -32,4 +28,4 @@ Build from [`apple/`](./apple/). Mac + Xcode required. (Watch face for Hex Count
 
 ## Build from source
 
-See the root [README](./README.md) (Android) and [apple/README.md](./apple/README.md) (Apple).
+See the root [README](./README.md).

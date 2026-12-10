@@ -14,7 +14,7 @@
 
 ## Verified
 
-- 2026-12-10 — Phone + Wear APKs built; demo wallet on device; Wear face shows days-until-end
+- 2026-12-10 — Phone + Wear APKs; Wear face days-until-end; public repo + release APKs
 - 2026-12-10 — Custom RPC prefs + Wear capability advertise / node fallback
 
 ## Next
